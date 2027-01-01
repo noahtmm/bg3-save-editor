@@ -662,7 +662,7 @@
 "It was not found in the item list of the save.": "在存檔的物品清單中未找到。",
 "Something else in the save refers to this item.": "存檔中的其他內容引用了此物品。",
 "Something else in the save still uses this item": "存檔中的其他內容仍在使用此物品",
-"The game installation was not found. Names are shown as internal IDs.": "未找到遊戲安裝。名稱將以內部 ID 顯示。",
+"The game was not found, so names are shown as internal IDs. Choose its folder in Settings.": "找不到遊戲，因此名稱顯示為內部 ID。請在設定中選擇遊戲資料夾。",
 "Could not read the names from the game: {0}": "無法從遊戲中讀取名稱：{0}",
 "Could not read the art from the game: {0}": "無法從遊戲中讀取影像：{0}",
 "This save cannot be opened. The file is damaged, incomplete or from a game version the app does not know. It has not been changed. ({0})": "無法開啟此存檔。檔案已損壞、不完整，或來自應用程式不了解的遊戲版本。檔案未被變更。（{0}）",
@@ -851,5 +851,13 @@
 "Has its own achievement, but it cannot be switched on here. Honour Mode has to be chosen when a new game starts.": "有專屬成就，但無法在這裡開啟。榮譽模式必須在開始新遊戲時選擇。",
 "This mode has no achievement of its own.": "此模式沒有專屬成就。",
 "You set every rule yourself in the game.": "所有規則由你在遊戲中自行設定。",
-"has starting effects the app cannot create": "帶有應用程式無法建立的初始效果"
+"has starting effects the app cannot create": "帶有應用程式無法建立的初始效果",
+"Change the game folder?": "變更遊戲資料夾？",
+"Change folder": "變更資料夾",
+"Not found": "找不到",
+"Game folder": "遊戲資料夾",
+"Use this folder": "使用此資料夾",
+"Find it for me": "自動尋找",
+"The folder that has Data and bin in it. In Steam: right-click the game, Manage, Browse local files. Then copy the path from the address bar.": "包含 Data 和 bin 的資料夾。在 Steam 中：右鍵點擊遊戲，選擇管理，瀏覽本機檔案，然後複製網址列中的路徑。",
+"The game files were not found there. Choose the folder that has Data and bin in it.": "那裡沒有遊戲檔案。請選擇包含 Data 和 bin 的資料夾。"
 }

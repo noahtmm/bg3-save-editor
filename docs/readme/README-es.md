@@ -22,7 +22,7 @@ Un editor local de partidas guardadas para Baldur's Gate 3 en Windows. Abre tus 
 ## Qué necesitas
 
 - Windows
-- Baldur's Gate 3 instalado con Steam
+- Baldur's Gate 3 de Steam o GOG. Si la aplicación no encuentra el juego, elige su carpeta en Ajustes
 
 No hay que instalar nada más. La aplicación se abre en su propia ventana en Edge o Chrome, o en una pestaña de tu navegador habitual si no tienes ninguno de los dos. Lee los nombres, iconos y fuentes de tu propia copia del juego, así que aquí no se incluye ningún archivo del juego.
 

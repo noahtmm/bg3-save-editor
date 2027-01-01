@@ -22,7 +22,7 @@ Un éditeur de sauvegardes local pour Baldur's Gate 3 sous Windows. Il ouvre vos
 ## Ce qu'il vous faut
 
 - Windows
-- Baldur's Gate 3 installé via Steam
+- Baldur's Gate 3 depuis Steam ou GOG. Si l'application ne trouve pas le jeu, choisissez son dossier dans les Paramètres
 
 Il n'y a rien d'autre à installer. L'application s'ouvre dans sa propre fenêtre avec Edge ou Chrome, ou dans un onglet de votre navigateur habituel si vous n'avez ni l'un ni l'autre. Elle lit les noms, les icônes et les polices dans votre propre copie du jeu : aucun fichier du jeu n'est donc inclus ici.
 

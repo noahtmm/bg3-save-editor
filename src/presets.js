@@ -8,6 +8,6 @@ exports.read=f=>fs.existsSync(f)?check(JSON.parse(fs.readFileSync(f,'utf8'))):{i
 exports.write=(f,p)=>{const v=check(p);fs.writeFileSync(f+'.new',JSON.stringify(v,null,1));fs.renameSync(f+'.new',f);return v};
 
 // What the app remembers between starts. None of it is important, so anything odd simply falls back to nothing
-const clean=p=>{const ids=(x,n)=>Array.isArray(x)?[...new Set(x.filter(str))].slice(0,n):[],l=p&&p.last,s=v=>typeof v==='string'&&v.length<200?v:'';return{lang:p&&/^[a-z]{2}(-[A-Z][a-z]{3})?$/.test(p.lang)?p.lang:'',reopen:!!(p&&p.reopen),fav:ids(p&&p.fav,300),recent:ids(p&&p.recent,24),last:l&&s(l.folder)?{folder:l.folder,char:s(l.char),tab:s(l.tab),sec:s(l.sec)}:null}};
+const clean=p=>{const ids=(x,n)=>Array.isArray(x)?[...new Set(x.filter(str))].slice(0,n):[],l=p&&p.last,s=v=>typeof v==='string'&&v.length<200?v:'';return{lang:p&&/^[a-z]{2}(-[A-Z][a-z]{3})?$/.test(p.lang)?p.lang:'',reopen:!!(p&&p.reopen),game:p&&typeof p.game==='string'&&p.game.length<500?p.game:'',fav:ids(p&&p.fav,300),recent:ids(p&&p.recent,24),last:l&&s(l.folder)?{folder:l.folder,char:s(l.char),tab:s(l.tab),sec:s(l.sec)}:null}};
 exports.prefs=f=>{try{return clean(JSON.parse(fs.readFileSync(f,'utf8')))}catch{return clean(null)}};
 exports.savePrefs=(f,p)=>{const v=clean(p);fs.writeFileSync(f+'.new',JSON.stringify(v));fs.renameSync(f+'.new',f);return v};

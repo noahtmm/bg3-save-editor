@@ -1,8 +1,5 @@
 // Names for items, characters, spells etc. from the player's own game files; cached per game version
 const fs=require('fs'),path=require('path'),pak=require('./pak.js'),lsf=require('./lsf.js');
-exports.findGame=()=>{const roots=[process.env['ProgramFiles(x86)']+'/Steam'],v=roots[0]+'/steamapps/libraryfolders.vdf';
-  if(fs.existsSync(v))for(const m of fs.readFileSync(v,'utf8').matchAll(/"path"\s+"([^"]+)"/g))roots.push(m[1].replace(/\\\\/g,'/'));
-  return roots.map(r=>r+'/steamapps/common/Baldurs Gate 3/Data').find(d=>fs.existsSync(d+'/Shared.pak'))};
 const attrs=s=>{const o={};for(const m of s.matchAll(/<attribute\s+([^>]*?)\/?>/g)){const g=k=>(m[1].match(new RegExp('\\b'+k+'="([^"]*)"'))||[])[1];o[g('id')]=g('handle')||g('value')}return o};
 const nodes=(x,id)=>{const r=[],re=new RegExp('<node id="'+id+'"[^>]*>([\\s\\S]*?)(?=<children>|</node>)','g');for(const m of x.matchAll(re))r.push(attrs(m[1]));return r};
 // What the game needs from an item's template to create one: settings, use actions and scripts
@@ -99,6 +96,6 @@ exports.build=(dir,own)=>{
 // The game keeps a language in Localization/<Name>.pak or Localization/<Name>/, beside big files with voices
 exports.language=(dir,folders)=>{const root=path.join(dir,'Localization');if(!fs.existsSync(root))return null;const all=fs.readdirSync(root,{recursive:true}).map(f=>f.replace(/\\/g,'/')).filter(f=>/\.pak$/i.test(f)&&!/voice|anim/i.test(f));
   for(const folder of folders){const paks=all.filter(f=>new RegExp('^'+folder+'(/|\\.pak$)','i').test(f)).sort().map(f=>'Localization/'+f.slice(0,-4));if(paks.length)return{folder,paks}}return null};
-exports.load=(cache,folders=[],dir=exports.findGame())=>{if(!dir)return null;const own=exports.language(dir,folders),key=fs.readdirSync(dir).filter(f=>/\.pak$/.test(f)).map(f=>f+fs.statSync(dir+'/'+f).size).join()+(own?own.paks.map(p=>p+fs.statSync(dir+'/'+p+'.pak').size).join():''),f=path.join(cache,own?'catalog-'+own.folder+'.json':'catalog.json');
+exports.load=(cache,folders=[],dir=require('./game.js').find())=>{if(!dir)return null;const own=exports.language(dir,folders),key=fs.readdirSync(dir).filter(f=>/\.pak$/.test(f)).map(f=>f+fs.statSync(dir+'/'+f).size).join()+(own?own.paks.map(p=>p+fs.statSync(dir+'/'+p+'.pak').size).join():''),f=path.join(cache,own?'catalog-'+own.folder+'.json':'catalog.json');
   try{const c=JSON.parse(fs.readFileSync(f));if(c.key===key&&c.v===12)return c.data}catch{}
   const data=exports.build(dir,own);fs.mkdirSync(cache,{recursive:true});/* 18 MB each: only English and the language in use stay */if(own)for(const x of fs.readdirSync(cache))if(/^catalog-\w+\.json$/.test(x))fs.rmSync(path.join(cache,x));fs.writeFileSync(f,JSON.stringify({key,v:12,data}));return data};

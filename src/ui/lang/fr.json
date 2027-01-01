@@ -662,7 +662,7 @@
 "It was not found in the item list of the save.": "Il est introuvable dans la liste d'objets de la sauvegarde.",
 "Something else in the save refers to this item.": "Autre chose dans la sauvegarde fait référence à cet objet.",
 "Something else in the save still uses this item": "Autre chose dans la sauvegarde utilise encore cet objet",
-"The game installation was not found. Names are shown as internal IDs.": "L'installation du jeu est introuvable. Les noms sont affichés comme ID internes.",
+"The game was not found, so names are shown as internal IDs. Choose its folder in Settings.": "Le jeu est introuvable, les noms sont donc affichés sous forme d'identifiants internes. Choisissez son dossier dans les Paramètres.",
 "Could not read the names from the game: {0}": "Impossible de lire les noms du jeu : {0}",
 "Could not read the art from the game: {0}": "Impossible de lire les images du jeu : {0}",
 "This save cannot be opened. The file is damaged, incomplete or from a game version the app does not know. It has not been changed. ({0})": "Cette sauvegarde ne peut pas être ouverte. Le fichier est endommagé, incomplet ou d'une version du jeu que l'application ne connaît pas. Il n'a pas été modifié. ({0})",
@@ -851,5 +851,13 @@
 "Has its own achievement, but it cannot be switched on here. Honour Mode has to be chosen when a new game starts.": "A son propre succès, mais il ne peut pas être activé ici. Le mode Honneur se choisit au début d'une nouvelle partie.",
 "This mode has no achievement of its own.": "Ce mode n'a pas de succès propre.",
 "You set every rule yourself in the game.": "Vous réglez chaque règle vous-même dans le jeu.",
-"has starting effects the app cannot create": "a des effets de départ que l'application ne peut pas créer"
+"has starting effects the app cannot create": "a des effets de départ que l'application ne peut pas créer",
+"Change the game folder?": "Changer le dossier du jeu ?",
+"Change folder": "Changer de dossier",
+"Not found": "Introuvable",
+"Game folder": "Dossier du jeu",
+"Use this folder": "Utiliser ce dossier",
+"Find it for me": "Chercher pour moi",
+"The folder that has Data and bin in it. In Steam: right-click the game, Manage, Browse local files. Then copy the path from the address bar.": "Le dossier qui contient Data et bin. Dans Steam : clic droit sur le jeu, Gérer, Parcourir les fichiers locaux. Copiez ensuite le chemin de la barre d'adresse.",
+"The game files were not found there. Choose the folder that has Data and bin in it.": "Les fichiers du jeu ne s'y trouvent pas. Choisissez le dossier qui contient Data et bin."
 }

@@ -662,7 +662,7 @@
 "It was not found in the item list of the save.": "No se encontró en la lista de objetos de la partida.",
 "Something else in the save refers to this item.": "Otra cosa de la partida hace referencia a este objeto.",
 "Something else in the save still uses this item": "Otra cosa de la partida aún usa este objeto",
-"The game installation was not found. Names are shown as internal IDs.": "No se encontró la instalación del juego. Los nombres se muestran como ID internos.",
+"The game was not found, so names are shown as internal IDs. Choose its folder in Settings.": "No se encontró el juego, así que los nombres se muestran como ID internos. Elige su carpeta en Ajustes.",
 "Could not read the names from the game: {0}": "No se pudieron leer los nombres del juego: {0}",
 "Could not read the art from the game: {0}": "No se pudieron leer los gráficos del juego: {0}",
 "This save cannot be opened. The file is damaged, incomplete or from a game version the app does not know. It has not been changed. ({0})": "Esta partida no se puede abrir. El archivo está dañado, incompleto o es de una versión del juego que la aplicación no conoce. No se ha modificado. ({0})",
@@ -851,5 +851,13 @@
 "Has its own achievement, but it cannot be switched on here. Honour Mode has to be chosen when a new game starts.": "Tiene su propio logro, pero no se puede activar aquí. El Modo Honor hay que elegirlo al empezar una partida nueva.",
 "This mode has no achievement of its own.": "Este modo no tiene un logro propio.",
 "You set every rule yourself in the game.": "Tú decides cada regla en el juego.",
-"has starting effects the app cannot create": "tiene efectos iniciales que la aplicación no puede crear"
+"has starting effects the app cannot create": "tiene efectos iniciales que la aplicación no puede crear",
+"Change the game folder?": "¿Cambiar la carpeta del juego?",
+"Change folder": "Cambiar carpeta",
+"Not found": "No encontrado",
+"Game folder": "Carpeta del juego",
+"Use this folder": "Usar esta carpeta",
+"Find it for me": "Buscarla por mí",
+"The folder that has Data and bin in it. In Steam: right-click the game, Manage, Browse local files. Then copy the path from the address bar.": "La carpeta que contiene Data y bin. En Steam: clic derecho en el juego, Administrar, Ver archivos locales. Luego copia la ruta de la barra de direcciones.",
+"The game files were not found there. Choose the folder that has Data and bin in it.": "Los archivos del juego no están ahí. Elige la carpeta que contiene Data y bin."
 }

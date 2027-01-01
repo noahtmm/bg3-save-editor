@@ -22,7 +22,7 @@ Ein lokaler Spielstand-Editor für Baldur's Gate 3 unter Windows. Er öffnet dei
 ## Was du brauchst
 
 - Windows
-- Baldur's Gate 3, über Steam installiert
+- Baldur's Gate 3 von Steam oder GOG. Findet die App das Spiel nicht, wähle seinen Ordner in den Einstellungen
 
 Mehr muss nicht installiert werden. Die App öffnet sich in einem eigenen Fenster in Edge oder Chrome, oder als Tab in deinem üblichen Browser, falls du keinen von beiden hast. Namen, Symbole und Schriften liest sie aus deiner eigenen Kopie des Spiels, deshalb sind hier keine Spieldateien enthalten.
 

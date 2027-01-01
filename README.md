@@ -28,7 +28,7 @@ drawn with the art from your own copy of the game.
 
 ## Get started
 
-You need Windows and Baldur's Gate 3 installed through Steam. Choose one of these ways to get the app, and quit the game before you save.
+You need Windows and Baldur's Gate 3 from Steam or GOG. If the app does not find the game, choose its folder in Settings. Choose one of these ways to get the app, and quit the game before you save.
 
 ### Download and run
 
